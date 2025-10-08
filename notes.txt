@@ -16,3 +16,12 @@ Algorithm (is a set of steps to carry out a task)
 Pandas -- it is used for data analysis
 Numpy -- is used to mathematical operations
 scikit-learn -- developed by google(it's algorithms are used for machine learning task)
+tensorflow  -- owned by google (Keras)
+pytorch -- owned by meta (facebook)
+matplotlib -- plot graphs 
+seaborn -- data visualization 
+
+
+
+
+kaggle you can find datasets on this website
