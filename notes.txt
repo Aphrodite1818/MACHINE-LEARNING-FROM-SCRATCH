@@ -1,0 +1,18 @@
+"""
+Virtual environment
+
+"""
+
+
+#python -m venv 'model' this creates a virtual environment named 'model'
+# .\model\Scripts\Activate  this activates the virtual environment
+#cls this clears the screen
+#pip install is used to install a module or library in python
+
+
+
+--------------common machine learning libraries-------------
+Algorithm (is a set of steps to carry out a task)
+Pandas -- it is used for data analysis
+Numpy -- is used to mathematical operations
+scikit-learn -- developed by google(it's algorithms are used for machine learning task)
